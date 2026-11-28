@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Notas</title>
+<meta name="description" content="Notas">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e8e93">
+<meta name="apple-mobile-web-app-title" content="Notas">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="notas-180.png">
+<link rel="icon" href="notas-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="estilos.css?v=2">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="marca">
+    <div class="avatar" id="avatar">
+      <img src="md.png" alt="" onerror="this.remove()">
+      <span class="iniciales">MD</span>
+    </div>
+    <div class="marca-texto">
+      <h1>Protocolo Semental 24 h</h1>
+      <p>Tu sexólogo de guardia</p>
+    </div>
+  </div>
+  <div class="acciones">
+    <div class="contador" id="contador" aria-live="polite"></div>
+    <button type="button" class="nuevo" id="nuevo" hidden>Nuova chat</button>
+  </div>
+</header>
+
+<main class="hilo" id="hilo" role="log" aria-live="polite" aria-label="Conversación">
+
+  <section class="bienvenida" id="bienvenida">
+    <div class="avatar avatar-grande" aria-hidden="true">
+      <img src="md.png" alt="" onerror="this.remove()">
+      <span class="iniciales">MD</span>
+    </div>
+    <p class="sello">MÉTODO DOMINIO · JULIÁN MEDRANO</p>
+    <h2>Protocolo Semental 24 h · tu sexólogo de guardia</h2>
+    <p class="bajada">
+      Contame qué pasó anoche (o qué querés prevenir) y te digo por qué pasó y qué hacer mañana con el método. Para arrancar: tu edad, en qué día del programa estás, qué te pasa y desde cuándo, y si tomás alguna medicación. Es privado y a cualquier hora.
+    </p>
+    <button type="button" class="seguir-ficha" id="seguir-ficha" hidden>
+      <strong>Seguir donde quedamos</strong>
+      <span id="ficha-vista"></span>
+    </button>
+    <div class="sugerencias">
+      <button class="sugerencia" type="button">Estoy en el día 6, tomé vino y a los 2 minutos se me vino</button>
+      <button class="sugerencia" type="button">Tengo una cita el sábado con alguien nuevo y estoy nervioso. ¿Qué hago antes?</button>
+      <button class="sugerencia" type="button">Llegué al 8 en la escala y no pude frenar. ¿Qué hice mal?</button>
+      <button class="sugerencia" type="button">Me salteé dos días del programa. ¿Empiezo de nuevo?</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="pie">
+  <div class="adjunto" id="adjunto" hidden>
+    <img id="adjunto-img" alt="Foto para enviar">
+    <button type="button" id="quitar-foto" aria-label="Quitar la foto">×</button>
+  </div>
+  <form class="compositor" id="compositor">
+    <button type="button" id="foto" class="boton-foto" aria-label="Agregar una foto">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor"
+              stroke-width="1.9" stroke-linejoin="round"/>
+        <circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      </svg>
+    </button>
+    <input type="file" id="archivo" accept="image/*" hidden>
+    <textarea id="entrada" rows="1" placeholder="Escribile al Protocolo…"
+              enterkeyhint="send" autocomplete="off"
+              aria-label="Escribile al Protocolo"></textarea>
+    <button type="submit" id="enviar" aria-label="Enviar">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor"
+              stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </form>
+  <p class="aviso">
+    Asistente con inteligencia artificial. Puede equivocarse y no reemplaza a un médico: ante dolor, sangre o molestias, consultá a un urólogo. No cambies ni dejes ninguna medicación sin hablarlo con tu médico. Los resultados varían de una persona a otra.
+  </p>
+</div>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
