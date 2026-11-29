@@ -4,7 +4,7 @@
    Extra: guarda la última «📋 Mi ficha» en el celular para seguir en una charla nueva. */
 
 const API = 'https://mrspggszwtvndlatsmxv.supabase.co/functions/v1/semental-24h';
-const LIMIT = 10;
+const LIMIT = 25;
 
 const hilo        = document.getElementById('hilo');
 const bienvenida  = document.getElementById('bienvenida');
